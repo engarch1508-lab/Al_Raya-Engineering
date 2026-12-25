@@ -1,0 +1,31 @@
+# AL-RAYA Engineering & Real Estate Consultancy (الراية للاستشارات الهندسية والعقارية)
+
+> AL-RAYA is an Egyptian engineering and real estate consultancy that represents real estate developers. It reviews, coordinates and follows up technical decisions on the owner’s behalf, from the feasibility study through design, licensing and construction to final handover.
+
+> الراية شركة استشارات هندسية وعقارية مصرية تمثّل المطورين العقاريين. تراجع القرارات الفنية وتنسّقها وتتابعها نيابةً عن المالك، من دراسة الجدوى مرورًا بالتصميم والتراخيص والتنفيذ وحتى التسليم النهائي.
+
+## Services
+- [Development Consultancy & Feasibility Studies](https://engarch1508-lab.github.io/Al_Raya-Engineering/services.html#s1): Preliminary development studies, Land development potential analysis, Project planning and development strategies, Space utilization and development optimization, Preliminary area schedules and development concepts
+- [Engineering Design Management](https://engarch1508-lab.github.io/Al_Raya-Engineering/services.html#s2): Architectural design coordination, Structural engineering coordination, MEP design coordination, Landscape and infrastructure coordination, Design review and technical compliance, Design optimization and value engineering
+- [Licensing & Regulatory Approvals](https://engarch1508-lab.github.io/Al_Raya-Engineering/services.html#s3): Building permits and licensing procedures, Coordination with governmental authorities, Technical documentation and regulatory compliance, Follow-up of approval procedures
+- [Project Management & Construction Supervision](https://engarch1508-lab.github.io/Al_Raya-Engineering/services.html#s4): Project execution monitoring, Construction supervision, Contractor coordination, Progress monitoring and reporting, Schedule and milestone monitoring, Quality assurance and quality control, Technical inspections and site reporting
+- [Technical & Engineering Management](https://engarch1508-lab.github.io/Al_Raya-Engineering/services.html#s5): Developer-side engineering representation, Technical office management, Shop drawing review and coordination, Material submittals and technical approvals, BOQ and technical specification reviews, Project documentation and handover management
+
+## الخدمات
+- [الاستشارات التطويرية ودراسات الجدوى](https://engarch1508-lab.github.io/Al_Raya-Engineering/ar/services.html#s1): دراسات التطوير الأولية، تحليل الإمكانات التطويرية للأرض، تخطيط المشروع واستراتيجيات التطوير، تحسين استغلال المساحات والتطوير، جداول المساحات الأولية والمفاهيم التطويرية
+- [إدارة التصميم الهندسي](https://engarch1508-lab.github.io/Al_Raya-Engineering/ar/services.html#s2): تنسيق التصميم المعماري، تنسيق التصميم الإنشائي، تنسيق تصميم الأعمال الكهروميكانيكية، تنسيق أعمال تنسيق الموقع والبنية التحتية، مراجعة التصميم والالتزام الفني، تحسين التصميم والهندسة القيمية
+- [التراخيص والموافقات التنظيمية](https://engarch1508-lab.github.io/Al_Raya-Engineering/ar/services.html#s3): رخص البناء وإجراءات الترخيص، التنسيق مع الجهات الحكومية، المستندات الفنية والالتزام التنظيمي، متابعة إجراءات الموافقات
+- [إدارة المشروعات والإشراف على التنفيذ](https://engarch1508-lab.github.io/Al_Raya-Engineering/ar/services.html#s4): متابعة تنفيذ المشروع، الإشراف على التنفيذ، التنسيق مع المقاولين، متابعة التقدم وإعداد التقارير، متابعة الجدول الزمني والمراحل الرئيسية، ضمان الجودة ومراقبتها، التفتيش الفني وتقارير الموقع
+- [الإدارة الفنية والهندسية](https://engarch1508-lab.github.io/Al_Raya-Engineering/ar/services.html#s5): تمثيل المطوّر هندسياً، إدارة المكتب الفني، مراجعة الرسومات التنفيذية وتنسيقها، اعتماد المواد والموافقات الفنية، مراجعة جداول الكميات والمواصفات الفنية، إدارة وثائق المشروع والتسليم
+
+## Pages
+- [AL-RAYA | Engineering & Real Estate Consultancy in Egypt](https://engarch1508-lab.github.io/Al_Raya-Engineering/): Egyptian engineering consultancy for real estate developers: feasibility studies, design management, building permits, construction supervision and handover.
+- [About AL-RAYA | Engineering Consultancy in Egypt](https://engarch1508-lab.github.io/Al_Raya-Engineering/about.html): AL-RAYA is an Egyptian engineering and real estate consultancy that represents developers across the whole project lifecycle.
+- [Engineering Consultancy Services in Egypt | AL-RAYA](https://engarch1508-lab.github.io/Al_Raya-Engineering/services.html): Feasibility studies, design management, licensing, construction supervision and technical office management for real estate developers in Egypt.
+- [Compounds, Malls & Mixed-Use Consultancy | AL-RAYA](https://engarch1508-lab.github.io/Al_Raya-Engineering/sectors.html): Engineering consultancy for residential compounds, malls, administrative buildings and mixed-use developments in Egypt.
+- [Request an Engineering Consultation | AL-RAYA](https://engarch1508-lab.github.io/Al_Raya-Engineering/contact.html): Tell AL-RAYA about your land or development project in Egypt and request an engineering consultation.
+- [الراية للاستشارات الهندسية والعقارية | مصر](https://engarch1508-lab.github.io/Al_Raya-Engineering/ar/): شركة استشارات هندسية للمطورين العقاريين في مصر: دراسات جدوى، إدارة تصميم، تراخيص بناء، إشراف على التنفيذ ومراقبة جودة حتى التسليم.
+- [عن الراية | شركة استشارات هندسية وعقارية في مصر](https://engarch1508-lab.github.io/Al_Raya-Engineering/ar/about.html): الراية شركة استشارات هندسية وعقارية مصرية تمثّل المطوّر العقاري طوال دورة حياة المشروع.
+- [خدمات الاستشارات الهندسية للمطورين في مصر | الراية](https://engarch1508-lab.github.io/Al_Raya-Engineering/ar/services.html): دراسات جدوى، إدارة تصميم، تراخيص بناء، إشراف على التنفيذ وإدارة المكتب الفني للمطورين العقاريين في مصر.
+- [استشاري كمبوندات ومولات ومبانٍ إدارية | الراية](https://engarch1508-lab.github.io/Al_Raya-Engineering/ar/sectors.html): استشارات هندسية للمجمعات السكنية والمولات والمباني الإدارية والمشروعات متعددة الاستخدامات في مصر.
+- [اطلب استشارة هندسية | الراية](https://engarch1508-lab.github.io/Al_Raya-Engineering/ar/contact.html): حدّثنا عن أرضك أو مشروعك العقاري في مصر واطلب استشارة هندسية من الراية.
